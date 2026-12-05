@@ -129,7 +129,7 @@ Make sure you have installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/mern-password-manager.git
+git clone https://github.com/ajinkya029/mern-password-manager.git
 ```
 
 ### 2. Navigate to the Project Directory
